@@ -6,7 +6,8 @@
 1. AirBlast
 1. AirBurst
 1. AirShield
-1. AirScooter
 1. AirSpout
-1. AirBlade
 1. AirPunch
+1. AirScooter
+1. AirBlade
+1. AirWheel (sequence)
