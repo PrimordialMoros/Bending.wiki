@@ -1,7 +1,7 @@
 ### List of Airbending abilities:
 
-1. AirAgility (Passive)
-1. GracefulDescent (Passive)
+1. AirAgility (passive)
+1. GracefulDescent (passive)
 1. AirSwipe
 1. AirBlast
 1. AirBurst
