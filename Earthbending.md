@@ -2,10 +2,14 @@
 
 1. DensityShift (Passive)
 1. EarthCling (Passive)
+1. FerroControl (Passive)
 1. EarthBlast
 1. EarthArmor
 1. Catapult
 1. Shockwave
 1. EarthLine
 1. EarthTunnel
+1. RaiseEarth
+1. Collapse
+1. MetalCable
 1. LavaDisk
