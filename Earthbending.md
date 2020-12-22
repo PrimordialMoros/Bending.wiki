@@ -11,5 +11,8 @@
 1. EarthTunnel
 1. RaiseEarth
 1. Collapse
+1. EarthGlove
 1. MetalCable
 1. LavaDisk
+1. EarthPillars (Sequence)
+1. EarthShards (Sequence)
