@@ -1,17 +1,18 @@
 ### This page is under construction
 
 ### Database support
-Remote databases:
-- PostgreSQL (preferred)
-- MariaDB
-- MySQL
+| Remote         | Local   |
+|:---------------|---------|
+| **PostgreSQL** | **H2**  |
+| MariaDB        | SQLite  |
+| MySQL          |         |
 
-Local databases:
-- H2 (preferred)
-- SQLite
+(preferred in bold)
 
 ### Main Features
-- Bending mobs
-- Bending players
-- Bending board
-- blah
+- Bend the 4 elements (Air, Water, Earth, Fire)
+- Support for bending mobs
+- Accurate collision system
+- Built-in bending board
+- Dynamic ability interactions
+- More coming soon 
