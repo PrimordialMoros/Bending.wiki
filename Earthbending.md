@@ -4,6 +4,7 @@
 1. EarthCling (Passive)
 1. FerroControl (Passive)
 1. EarthBlast
+1. EarthShot
 1. EarthArmor
 1. Catapult
 1. Shockwave
