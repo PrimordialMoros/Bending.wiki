@@ -5,6 +5,7 @@
 1. FerroControl (Passive)
 1. EarthBlast
 1. EarthShot
+1. EarthSmash
 1. EarthArmor
 1. Catapult
 1. Shockwave
