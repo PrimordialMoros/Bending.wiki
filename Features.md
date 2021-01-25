@@ -15,4 +15,5 @@
 - Accurate collision system
 - Built-in bending board
 - Dynamic ability interactions
-- More coming soon 
+- Support for custom translations and localization
+- More coming soon
