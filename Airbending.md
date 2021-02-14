@@ -9,5 +9,6 @@
 1. AirSpout
 1. AirPunch
 1. AirScooter
+1. Tornado
 1. AirBlade
 1. AirWheel (Sequence)
