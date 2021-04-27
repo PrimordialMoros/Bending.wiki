@@ -2,6 +2,7 @@
 
 1. FireBlast
 1. FireBurst
+1. FireBreath
 1. HeatControl
 1. FireJet
 1. FireShield
