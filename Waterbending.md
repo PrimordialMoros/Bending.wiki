@@ -10,10 +10,10 @@
 1. WaterSpout
 1. WaterBubble
 1. PhaseChange
+1. FrostBreath
 1. IceCrawl
 1. IceSpike
 1. IceWall
 1. HealingWaters
 1. IceBerg (Sequence)
-1. FrostBreath (Sequence)
 1. WaterGimbal (Sequence)
