@@ -11,7 +11,6 @@
 1. Bolt
 1. Combustion
 1. FireKick (Sequence)
-1. JetBlast (Sequence)
 1. FireWheel (Sequence)
 1. FireSpin (Sequence)
 1. FireWave (Sequence)
