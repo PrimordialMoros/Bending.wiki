@@ -13,4 +13,3 @@
 1. FireKick (Sequence)
 1. FireWheel (Sequence)
 1. FireSpin (Sequence)
-1. FireWave (Sequence)
