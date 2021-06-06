@@ -1,5 +1,4 @@
 - [Home](Home)
-- [Features](Features)
 - [Getting Started](Getting-Started)
 - Abilities
   - [Airbending](Airbending)
@@ -8,3 +7,4 @@
   - [Firebending](Firebending)
 - [Presets](Presets)
 - [Modifiers](Modifiers)
+- [Localization](Localization)
