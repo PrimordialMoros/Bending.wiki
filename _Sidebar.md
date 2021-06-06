@@ -1,0 +1,10 @@
+- [Home](Home)
+- [Features](Features)
+- [Getting Started](GettingStarted)
+- Abilities
+  - [Airbending](Airbending)
+  - [Waterbending](Waterbending)
+  - [Earthbending](Earthbending)
+  - [Firebending](Firebending)
+- [Presets](Presets)
+- [Modifiers](Modifiers)
