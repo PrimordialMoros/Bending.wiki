@@ -17,3 +17,8 @@
 - Dynamic ability interactions
 - Support for custom translations and localization
 - More coming soon
+
+### Protection Plugin Support
+- WorldGuard
+- GriefPrevention
+- Towny
