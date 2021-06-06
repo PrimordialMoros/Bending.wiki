@@ -2,11 +2,11 @@
 
 The bending plugin currently supplies 3 base commands:
 
-| Base Command | Aliases                               | Description        |
-|--------------|---------------------------------------|--------------------|
+| Base Command | Aliases                               | Description         |
+|--------------|---------------------------------------|---------------------|
 | `bending`    | `bending, bend, b, avatar, atla, tla` | [[Getting Started]] |
-| `preset`     | `presets, preset, pr, p`              | [[Using Presets]]   |
-| `modify`     | `bmodify, bmod, bm, modify, mod`      | [[Modifiers]]      |
+| `preset`     | `presets, preset, pr, p`              | Using [[Presets]]   |
+| `modify`     | `bmodify, bmod, bm, modify, mod`      | [[Modifiers]]       |
 
 Command argument syntax: `<required argument> [optional argument]`
 
