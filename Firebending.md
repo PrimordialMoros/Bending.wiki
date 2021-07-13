@@ -8,7 +8,7 @@
 1. FireShield
 1. Blaze
 1. FireWall
-1. Bolt
+1. Lightning
 1. Combustion
 1. FireKick (Sequence)
 1. FireWheel (Sequence)
