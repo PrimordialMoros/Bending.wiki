@@ -6,5 +6,6 @@
   - [Earthbending](Earthbending)
   - [Firebending](Firebending)
 - [Presets](Presets)
+- [Placeholders](Placeholders)
 - [Modifiers](Modifiers)
 - [Localization](Localization)
