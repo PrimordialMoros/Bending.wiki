@@ -6,9 +6,9 @@ There are 3 types of abilities depending on how they are activated and used:
 
 ## Getting started
 Once you've setup your server and added the plugin:
-1. `/bending choose <element>` to select an element
-1. `/bending display <element>` to view a list of available abilities
-1. `/bending info <ability name>` to view a description and instructions for the specified ability
+1. `/bending choose [element]` to select an element
+1. `/bending help <element>` to view a list of available abilities
+1. `/bending help <ability name>` to view a description and instructions for the specified ability
 1. `/bending bind <ability name> [slot #]` to bind an active ability to the given slot (or your currently selected slot if you omit the number)
 
 Since your amount of slots is finite (9 hotbar slots) you have to carefully choose what abilities you want to use as well as their order.
