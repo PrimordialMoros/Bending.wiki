@@ -7,6 +7,8 @@
   - [Firebending](Firebending)
 - [Presets](Presets)
 - [Modifiers](Modifiers)
+- [Commands](Commands)
+- [Permissions](Permissions)
 - [Localization](Localization)
 - [Placeholders](Placeholders)
 - [Developer API](Developer-API)
