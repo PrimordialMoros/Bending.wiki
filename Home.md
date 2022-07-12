@@ -11,11 +11,11 @@ Bending is a free and open source Minecraft plugin that brings the universe of _
 
 ### Main Features
 - Bend the 4 elements (Air, Water, Earth, Fire)
-- Support for bending mobs
-- Accurate collision system
 - Built-in bending board
 - Dynamic ability interactions
+- Accurate collision system
 - Support for custom translations and [[Localization]]
+- Support for bending mobs
 - More coming soon
 
 ### Protection Plugin Support
