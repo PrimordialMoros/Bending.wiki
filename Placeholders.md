@@ -1,6 +1,6 @@
 ### PlaceholderAPI
 
-For placeholders with an argument, the argument must be included at the end of the placeholder separated by an underscore `_`.
+For placeholders with an argument, the argument must be appended at the end of the placeholder after an underscore (`_`).
 
 | Placeholder                  | Argument     | Description   |
 |:-----------------------------|--------------|---------------|
