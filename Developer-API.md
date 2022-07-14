@@ -52,3 +52,7 @@ if (provider != null) {
   // Do stuff with it
 }
 ```
+
+## Example Project
+
+Take a look at this [example project](https://github.com/PrimordialMoros/bending-test-plugin) which adds a new ability. 
