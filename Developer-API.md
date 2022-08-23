@@ -2,7 +2,7 @@
 
 The API artifact is published to the Maven Central repository:
 
-[![Maven Central](https://img.shields.io/maven-central/v/me.moros/bending-api?label=bending%20api&style=flat-square)](https://search.maven.org/artifact/me.moros/bending-api)
+[![Maven Central](https://img.shields.io/maven-central/v/me.moros/bending-api?label=bending-api&style=flat-square)](https://search.maven.org/artifact/me.moros/bending-api)
 #### Maven
 ```xml
  <dependency>
