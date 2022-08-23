@@ -1,11 +1,14 @@
 ## Adding Bending to your project
-The API artifact is published to the Maven Central repository
+
+The API artifact is published to the Maven Central repository:
+
+[![Maven Central](https://img.shields.io/maven-central/v/me.moros/bending-api?label=bending%20api&style=flat-square)](https://search.maven.org/artifact/me.moros/bending-api)
 #### Maven
 ```xml
  <dependency>
     <groupId>me.moros</groupId>
     <artifactId>bending-api</artifactId>
-    <version>2.0.0</version>
+    <version>2.1.0</version>
     <scope>provided</scope>
 </dependency>
  ```
@@ -17,7 +20,7 @@ repositories {
 }
 
 dependencies {
-    implementation("me.moros:bending-api:2.0.0")
+    implementation("me.moros:bending-api:2.1.0")
 }
 ```
 
