@@ -3,6 +3,7 @@
 1. DensityShift (Passive)
 1. EarthCling (Passive)
 1. FerroControl (Passive)
+1. Locksmithing (Passive)
 1. EarthBlast
 1. EarthShot
 1. EarthSmash
