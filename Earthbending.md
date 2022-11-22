@@ -17,5 +17,6 @@
 1. EarthGlove
 1. MetalCable
 1. LavaDisk
+1. LavaFlux
 1. EarthPillars (Sequence)
 1. EarthShards (Sequence)
