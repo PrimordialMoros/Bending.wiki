@@ -6,7 +6,7 @@ Bending is a free and open source Minecraft plugin that brings the universe of _
 | PostgreSQL*    | H2*      |
 | MariaDB        | SQlite   |
 | MySQL          | HyperSQL |
-|                | JSON     |  
+|                | Json     |  
 
 *preferred
 
