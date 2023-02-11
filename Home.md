@@ -1,11 +1,12 @@
 Bending is a free and open source Minecraft plugin that brings the universe of _Avatar: The Last Airbender_ to your server.
 
-### Database support
+### Storage support
 | Remote         | Local    |
 |:---------------|----------|
 | PostgreSQL*    | H2*      |
 | MariaDB        | SQlite   |
 | MySQL          | HyperSQL |
+|                | JSON     |  
 
 *preferred
 
