@@ -5,10 +5,17 @@ The API artifact is published to the Maven Central repository:
 [![Maven Central](https://img.shields.io/maven-central/v/me.moros/bending-api?label=bending-api&style=flat-square)](https://search.maven.org/artifact/me.moros/bending-api)
 #### Maven
 ```xml
+  <repositories>
+    <repository>
+        <id>sonatype-oss-snapshots1</id>
+        <url>https://s01.oss.sonatype.org/content/repositories/snapshots/</url>
+    </repository>
+  </repositories>
+
  <dependency>
     <groupId>me.moros</groupId>
     <artifactId>bending-api</artifactId>
-    <version>2.1.0</version>
+    <version>3.0.0-SNAPSHOT</version>
     <scope>provided</scope>
 </dependency>
  ```
@@ -17,29 +24,11 @@ The API artifact is published to the Maven Central repository:
 ```kotlin
 repositories {
     mavenCentral()
+    maven("https://s01.oss.sonatype.org/content/repositories/snapshots/") // For snapshots
 }
 
 dependencies {
-    implementation("me.moros:bending-api:2.1.0")
-}
-```
-
-### Using Snapshot Builds
-To use snapshot builds, you will need to add the following repository:
-#### Maven
-```xml
-<repositories>
-    <repository>
-        <id>sonatype-oss-snapshots1</id>
-        <url>https://s01.oss.sonatype.org/content/repositories/snapshots/</url>
-    </repository>
-</repositories>
- ```
-
-#### Gradle (Kotlin)
-```kotlin
-repositories {
-    maven("https://s01.oss.sonatype.org/content/repositories/snapshots/")
+    implementation("me.moros:bending-api:3.0.0-SNAPSHOT")
 }
 ```
 
@@ -47,6 +36,7 @@ repositories {
 
 The root API interface is Game.
 
+### Bukkit
 You can obtain it using the Bukkit ServicesManager
 ```java
 RegisteredServiceProvider<Game> provider = Bukkit.getServicesManager().getRegistration(Game.class);
@@ -54,6 +44,22 @@ if (provider != null) {
   Game game = provider.getProvider();
   // Do stuff with it
 }
+```
+
+### Sponge
+```java
+ServiceRegistration<Game> provider = Sponge.game().serviceProvider().registration(Game.class).orElse(null);
+if (provider != null) {
+  Game game = provider.service();
+  // Do stuff with it
+}
+```
+
+### All platforms
+
+An instance of Game can also be obtained from the GameProvider class.
+```java
+Game game = GameProvider.get(); // Throws IllegalStateException if Game isn't loaded
 ```
 
 ## Example Project
