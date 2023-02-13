@@ -1,9 +1,9 @@
 Bending is a free and open source mod/plugin that brings the universe of _Avatar: The Last Airbender_ to Minecraft.
 
 ### Supported Platforms
-- Fabric (serverside mod, also works in singleplayer)
-- Paper
-- Sponge
+- [Fabric](Fabric) (serverside mod, also works in singleplayer)
+- [Paper](Paper)
+- [Sponge](Sponge)
 
 ### Storage support
 | Remote         | Local    |
