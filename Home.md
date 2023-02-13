@@ -24,10 +24,4 @@ Bending is a free and open source mod/plugin that brings the universe of _Avatar
 - Support for bending mobs
 - More coming soon
 
-### Protection Plugin Support
-- WorldGuard
-- GriefPrevention
-- Towny
-- LWC
-
 If you are new to bending then check the [[Getting Started]] page.
