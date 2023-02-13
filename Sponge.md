@@ -1,0 +1,9 @@
+Note: While the sponge implementation is functional, it is not production ready yet. Some events have not been fully implemented yet, resulting in inconsistencies with some bending systems like TempBlocks.
+
+## Version Compatibility
+| Bending           | Sponge                      |
+|:------------------|-----------------------------|
+| 3.0.0             | 1.10.0-SNAPSHOT (MC 1.19.3) |
+
+### Protection Plugin Support
+- TBD
