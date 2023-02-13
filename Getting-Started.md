@@ -5,7 +5,7 @@ There are 3 types of abilities depending on how they are activated and used:
 - Sequences are only activated by following a precise series of active (bound) abilities and therefore cannot be bound themselves.
 
 ## Getting started
-Once you've setup your server and added the plugin:
+Once you've setup your server and added the plugin or loaded the fabric mod (for singleplayer):
 1. `/bending choose [element]` to select an element
 1. `/bending help <element>` to view a list of available abilities
 1. `/bending help <ability name>` to view a description and instructions for the specified ability
