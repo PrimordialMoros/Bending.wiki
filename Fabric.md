@@ -9,3 +9,6 @@ If you wish, you can install the mod on your client to bend in singleplayer worl
 
 ### Protection Plugin Support
 - TBD
+
+### Storage
+Note: To keep file size down, the Fabric version only includes the H2 database driver in the jar (flatfile/JSON also works).
