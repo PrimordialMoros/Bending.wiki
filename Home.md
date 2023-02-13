@@ -11,7 +11,7 @@ Bending is a free and open source mod/plugin that brings the universe of _Avatar
 | PostgreSQL*    | H2*      |
 | MariaDB        | SQlite   |
 | MySQL          | HyperSQL |
-|                | Json     |  
+|                | Json     |
 
 *preferred
 
