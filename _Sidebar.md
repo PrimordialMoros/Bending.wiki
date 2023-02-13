@@ -12,7 +12,7 @@
 - [Localization](Localization)
 - [Placeholders](Placeholders)
 - Platforms
-  - [Paper](Paper)
   - [Fabric](Fabric)
+  - [Paper](Paper)
   - [Sponge](Sponge)
 - [Developer API](Developer-API)
