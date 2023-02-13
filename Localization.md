@@ -1,9 +1,15 @@
-You can add custom translations by creating a editing a copy of [messages](https://github.com/PrimordialMoros/Bending/blob/master/common/src/main/resources/bending/lang/messages_en.properties) and adding it to the plugin's/mod's directory under translations.
+There's a [Crowdin](https://crowdin.com/project/bending) project you can contribute translations to.
 
-### Example:
+You can also add custom translations by editing a copy of [messages](https://github.com/PrimordialMoros/Bending/blob/master/common/src/main/resources/bending/lang/messages_en.properties) and adding it to the plugin's/mod's directory under translations.
+
+### Example
 ```
-├── data
-├── translations
-│   └── messages_fr.properties
-└── bending.conf
+plugins/config
+│── bending
+│   ├── bending.conf
+│   ├── data
+│   │   └── ...
+│   └── translations
+│       └── messages_fr.properties
+│── <other plugins/mods>
 ```
