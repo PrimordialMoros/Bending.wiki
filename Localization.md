@@ -7,6 +7,8 @@ You can also add custom translations by editing a copy of [messages](https://git
 plugins/config
 │── bending
 │   ├── bending.conf
+│   ├── addons
+│   │   └── ...
 │   ├── data
 │   │   └── ...
 │   └── translations
