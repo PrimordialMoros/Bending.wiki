@@ -3,9 +3,9 @@ The Fabric version of Bending is a serverside mod and doesn't require any mods i
 If you wish, you can install the mod on your client to bend in singleplayer worlds!
 
 ## Version Compatibility
-| Bending           | Fabric/MC      |
-|:------------------|----------------|
-| 3.0.0             | 1.19.3         |
+| Bending                | Fabric/MC      |
+|:-----------------------|----------------|
+| 3.0.0 - 3.1.0-SNAPSHOT | 1.19.3         |
 
 ### Protection Plugin Support
 - TBD
