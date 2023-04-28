@@ -5,7 +5,8 @@ If you wish, you can install the mod on your client to bend in singleplayer worl
 ## Version Compatibility
 | Bending                | Fabric/MC      |
 |:-----------------------|----------------|
-| 3.0.0 - 3.1.0-SNAPSHOT | 1.19.3         |
+| 3.1.0                  | 1.19.4         |
+| 3.0.0                  | 1.19.3         |
 
 ### Protection Plugin Support
 - TBD
