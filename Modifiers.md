@@ -6,8 +6,8 @@ Abilities can have some common attributes:
 Modifiers allow you to tweak those attributes.
 
 There are 2 commands to manage attribute modifiers:
-* `/bending modifier clear` to clear all active modifiers
-* `/bending modifier add <policy> <attribute> <operation> <amount>` to add a new attribute modifier
+* `/bending modifier clear [target]` to clear all active modifiers
+* `/bending modifier add <policy> <attribute> <operation> <amount> [target]` to add a new attribute modifier
 
 ### Arguments explanation
 
