@@ -28,5 +28,5 @@ Command argument syntax: `<required argument> [optional argument]`
 |----------------------------------|----------------------------|--------------------------------------------------------|
 | `/bending reload`                | `bending.command.reload`   | Reload the plugin and its translations                 |
 | `/bending add <element>`         | `bending.command.add`      | Add an element                                         |
-| `/bending remove <arena>`        | `bending.command.remove`   | Remove an element                                      |
+| `/bending remove <element>`        | `bending.command.remove`   | Remove an element                                      |
 | `/bending modifier`              | `bending.command.modify`   | [[Modifiers]]                                          |
