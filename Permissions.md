@@ -8,7 +8,7 @@ Each ability requires the `bending.ability.<name>` permission node in order to b
 * `bending.lava` - Allows players to use lavabending abilities and features
 * `bending.metal` - Allows players to use metalbending abilities and features
 * `bending.bluefire` - Makes your firebending abilities utilize blue fire. This is only visual, there's no other effect to gameplay
-* `bending.admin.override` - Allows you to override and break containers locked by the Locksmithing metal passive
+* `bending.admin.overridelock` - Allows you to override and break containers locked by the Locksmithing metal passive
 -----
 
 ### LuckPerms
