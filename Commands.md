@@ -1,6 +1,6 @@
 ## General information
 
-The Bending plugin currently has one base command:
+Bending currently has one base command:
 
 | Base Command | Aliases                               | Description         |
 |--------------|---------------------------------------|---------------------|
