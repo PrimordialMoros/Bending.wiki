@@ -12,6 +12,6 @@ plugins/config
 │   ├── data
 │   │   └── ...
 │   └── translations
-│       └── messages_fr.properties
+│       └── fr.properties
 │── <other plugins/mods>
 ```
