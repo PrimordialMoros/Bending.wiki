@@ -3,19 +3,19 @@ _Airbending is the bending art used by the Air Nomads. It concentrates on speed 
 
 ### Index:
 
-1. [AirAgility](#AirAgility) (Passive)
-1. [GracefulDescent](#GracefulDescent) (Passive)
-1. [AirSwipe](#AirSwipe)
-1. [AirBlast](#AirBlast)
-1. [AirBurst](#AirBurst)
-1. [AirBreath](#AirBreath)
-1. [AirShield](#AirShield)
-1. [AirSpout](#AirSpout)
-1. [AirPunch](#AirPunch)
-1. [AirScooter](#AirScooter)
-1. [Tornado](#Tornado)
-1. [AirBlade](#AirBlade)
-1. [AirWheel](#AirWheel) (Sequence)
+1. [AirAgility](#airagility) (Passive)
+1. [GracefulDescent](#gracefuldescent) (Passive)
+1. [AirSwipe](#airswipe)
+1. [AirBlast](#airblast)
+1. [AirBurst](#airburst)
+1. [AirBreath](#airbreath)
+1. [AirShield](#airshield)
+1. [AirSpout](#airspout)
+1. [AirPunch](#airpunch)
+1. [AirScooter](#airscooter)
+1. [Tornado](#tornado)
+1. [AirBlade](#airblade)
+1. [AirWheel](#airwheel) (Sequence)
 
 -----
 
