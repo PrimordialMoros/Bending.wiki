@@ -5,10 +5,17 @@ Check [[Commands]]
 Each ability requires the `bending.ability.<name>` permission node in order to be bound and used (e.g `bending.ability.catapult`).
 
 #### Special permissions
-* `bending.lava` - Allows players to use lavabending abilities and features
-* `bending.metal` - Allows players to use metalbending abilities and features
-* `bending.bluefire` - Makes your firebending abilities utilize blue fire. This is only visual, there's no other effect to gameplay
-* `bending.admin.overridelock` - Allows you to override and break containers locked by the Locksmithing metal passive
+
+| Permission                      | Default Value | Description                                                                        |
+|---------------------------------|---------------|------------------------------------------------------------------------------------|
+| `bending.lava`                  | True          | Allows the use of lavabending abilities and features                               |
+| `bending.metal`                 | True          | Allows the use of metalbending abilities and features                              |
+| `bending.bluefire`              | Operator      | Makes the user's firebending abilities utilize blue fire (like Azula)<sup>1</sup>  |
+| `bending.board`                 | True          | Allows players to view the bending board                                           |
+| `bending.admin.overridelock`    | False         | Allows overriding and breaking containers locked by the Locksmithing metal passive |
+
+<sup>1. This is only visual, there's no other effect to gameplay. If you wish to make the user skills more powerful you can use [[Modifiers]].</sup>
+
 -----
 
 ### LuckPerms
