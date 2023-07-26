@@ -2,6 +2,7 @@
 
 The API artifact is published to the Maven Central repository:
 
+
 [![Maven Central](https://img.shields.io/maven-central/v/me.moros/bending-api?label=bending-api&style=flat-square)](https://search.maven.org/artifact/me.moros/bending-api)
 #### Maven
 ```xml
@@ -32,7 +33,9 @@ dependencies {
 }
 ```
 
-## Obtaining an instance of the API:
+## Obtaining an instance of the API
+
+[![Javadocs](https://img.shields.io/badge/docs-javadocs-informational?style=flat-square)](https://javadoc.io/doc/me.moros/bending-api)
 
 The root API interface is Game.
 
