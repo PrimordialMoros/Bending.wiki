@@ -17,4 +17,4 @@
   - [Sponge](Sponge)
 - Developers
   - [Developer API](Developer-API)
-  - [Addons](Addon)
+  - [Addons](Addons)
