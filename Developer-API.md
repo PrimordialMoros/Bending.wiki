@@ -65,6 +65,4 @@ An instance of Game can also be obtained from the GameProvider class.
 Game game = GameProvider.get(); // Throws IllegalStateException if Game isn't loaded
 ```
 
-## Example Project
-
-Take a look at this [example project](https://github.com/PrimordialMoros/bending-test-plugin) which adds a new ability. 
+You can also check the [addon system](Addons).
