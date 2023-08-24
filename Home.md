@@ -20,8 +20,8 @@ If you are new to bending then check the [[Getting Started]] page.
 | Remote         | Local    |
 |:---------------|----------|
 | PostgreSQL*    | H2*      |
-| MariaDB        | SQlite   |
-| MySQL          | HyperSQL |
+| MariaDB        | HyperSQL |
+| MySQL          | SQlite   |
 |                | Json     |
 
 *preferred
