@@ -21,7 +21,6 @@ If you are new to bending then check the [[Getting Started]] page.
 |:---------------|----------|
 | PostgreSQL*    | H2*      |
 | MariaDB        | HyperSQL |
-| MySQL          | SQLite   |
-|                | Json     |
+| MySQL          | Json     |
 
 *preferred
