@@ -24,11 +24,14 @@ Command argument syntax: `<required argument> [optional argument]`
 
 ## Admin commands
 
-| Command                          | Permission                 | Description                                            |
-|----------------------------------|----------------------------|--------------------------------------------------------|
-| `/bending reload`                | `bending.command.reload`   | Reload the plugin and its translations                 |
-| `/bending add <element>`         | `bending.command.add`      | Add an element                                         |
-| `/bending remove <element>`      | `bending.command.remove`   | Remove an element                                      |
-| `/bending modifier`              | `bending.command.modify`   | [[Modifiers]]                                          |
-| `/bending export [file]`         | `bending.command.export`   | [[Storage]]                                            |
-| `/bending import <file>`         | `bending.command.import`   | [[Storage]]                                            |
+| Command                              | Permission                     | Description                                            |
+|--------------------------------------|--------------------------------|--------------------------------------------------------|
+| `/bending reload`                    | `bending.command.reload`       | Reload the plugin and its translations                 |
+| `/bending choose <element> [target]` | `bending.command.choose.other` | Choose the specified element for the specified user    |
+| `/bending add <element>`             | `bending.command.add`          | Add an element                                         |
+| `/bending add <element> [target]`    | `bending.command.add.other`    | Add an element to the specified user                   |
+| `/bending remove <element>`          | `bending.command.remove`       | Remove an element                                      |
+| `/bending remove <element> [target]` | `bending.command.remove.other` | Remove an element from the specified user              |
+| `/bending modifier`                  | `bending.command.modify`       | [[Modifiers]]                                          |
+| `/bending export [file]`             | `bending.command.export`       | [[Storage]]                                            |
+| `/bending import <file>`             | `bending.command.import`       | [[Storage]]                                            |
