@@ -30,3 +30,5 @@ Command argument syntax: `<required argument> [optional argument]`
 | `/bending add <element>`         | `bending.command.add`      | Add an element                                         |
 | `/bending remove <element>`      | `bending.command.remove`   | Remove an element                                      |
 | `/bending modifier`              | `bending.command.modify`   | [[Modifiers]]                                          |
+| `/bending export [file]`         | `bending.command.export`   | [[Storage]]                                            |
+| `/bending import <file>`         | `bending.command.import`   | [[Storage]]                                            |
