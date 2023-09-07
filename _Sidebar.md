@@ -11,6 +11,7 @@
 - [Modifiers](Modifiers)
 - [Localization](Localization)
 - [Placeholders](Placeholders)
+- [Storage](Storage)
 - Platforms
   - [Fabric](Fabric)
   - [Paper](Paper)
