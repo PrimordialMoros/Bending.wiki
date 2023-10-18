@@ -6,3 +6,6 @@ Once you've bound your abilities:
 1. `/bending preset list` to list your current presets
 1. `/bending preset bind <name>` to bind the preset with the specified name
 1. `/bending preset remove <name>` to delete a preset if you change your mind
+
+### Automatic Presets
+Presets named after an element (`air`, `water`, `earth`, `fire`) are a special case. They will be automatically bound when choosing the respective element!
