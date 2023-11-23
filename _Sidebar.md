@@ -16,6 +16,7 @@
   - [Fabric](Fabric)
   - [Paper](Paper)
   - [Sponge](Sponge)
+- [Protections](Protection)
 - Developers
   - [Developer API](Developer-API)
   - [Addons](Addons)
