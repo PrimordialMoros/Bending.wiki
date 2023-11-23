@@ -8,7 +8,7 @@
 | 2.1.0 - 2.2.0          | 1.18.2, 1.19.2 |
 
 ### [[Protection]] Plugin Support
-- [WorldGuard](Protection#WorldGuard)
+- WorldGuard
 - GriefPrevention
-- [Towny](Protection#Towny)
+- Towny
 - LWC
