@@ -217,6 +217,7 @@ This utility ability is inspired by badger moles. It allows you to dig a hole wh
 cooldown=2000
 range=10
 radius=1
+speed=2
 extract-ores=true
 ```
 </details>
