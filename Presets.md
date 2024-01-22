@@ -9,3 +9,12 @@ Once you've bound your abilities:
 
 ### Automatic Presets
 Presets named after an element (`air`, `water`, `earth`, `fire`) are a special case. They will be automatically bound when choosing the respective element!
+
+### Limits
+A global preset limit can be configured in `bending.conf` under `properties.max-presets`.
+By default, a value of 0 will allow infinite presets to be created.
+
+#### Overriding limits with LuckPerms
+If you use LuckPerms you can override limits for a specific user or group by setting the `bending-max-presets` meta key to your desired amount.
+
+Usage: `/lp user/group <user|group> meta set bending-max-presets <value> [context...]`
