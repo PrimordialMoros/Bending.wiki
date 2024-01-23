@@ -33,5 +33,6 @@ Command argument syntax: `<required argument> [optional argument]`
 | `/bending remove <element>`          | `bending.command.remove`       | Remove an element                                      |
 | `/bending remove <element> [target]` | `bending.command.remove.other` | Remove an element from the specified user              |
 | `/bending modifier`                  | `bending.command.modify`       | [[Modifiers]]                                          |
+| `/bending attributes <ability>`      | `bending.command.attribute`    | View all attribute values for a specific ability       |
 | `/bending export [file]`             | `bending.command.export`       | [[Storage]]                                            |
 | `/bending import <file>`             | `bending.command.import`       | [[Storage]]                                            |
