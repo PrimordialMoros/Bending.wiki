@@ -27,3 +27,6 @@ Bending adds 2 custom [Contexts](https://luckperms.net/wiki/Context) to the popu
 | bending:avatar  | Returns if the player has all 4 elements        | bending:avatar=true   | 
 
 You can use these to automatically apply prefixes to players based on their elements!
+
+Example:
+`/lp group default meta addprefix 100 "[Air] " bending:element=air`
