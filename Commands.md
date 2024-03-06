@@ -2,9 +2,9 @@
 
 Bending currently has one base command:
 
-| Base Command | Aliases                               | Description         |
-|--------------|---------------------------------------|---------------------|
-| `bending`    | `bending, bend, b, avatar, atla, tla` | [[Getting Started]] |
+| Base Command | Aliases      | Description         |
+|--------------|--------------|---------------------|
+| `bending`    | `bending, b` | [[Getting Started]] |
 
 Command argument syntax: `<required argument> [optional argument]`
 
