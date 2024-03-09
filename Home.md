@@ -3,24 +3,18 @@ Bending is a free and open source mod/plugin that brings the universe of _Avatar
 If you are new to bending then check the [[Getting Started]] page.
 
 ### Main Features
-- Bend the 4 elements (Air, Water, Earth, Fire)
-- Built-in bending board
+- 4 elements (Air, Water, Earth, Fire)
+- 60+ unique elemental abilities
+- High performance
+- User friendly
 - Dynamic ability interactions
 - Accurate collision system
-- Support for custom translations and [[Localization]]
+- Compelling combat system
+- Fully [translatable](../Localization)
 - Support for bending mobs
-- More coming soon
+- Robust, flexible [API](../Developer-API)
 
 ### Supported Platforms
 - [Fabric](Fabric) (serverside mod, also works in singleplayer)
 - [Paper](Paper)
 - [Sponge](Sponge)
-
-### Storage support
-| Remote         | Local    |
-|:---------------|----------|
-| PostgreSQL*    | H2*      |
-| MariaDB        | HyperSQL |
-| MySQL          | Json     |
-
-*preferred
