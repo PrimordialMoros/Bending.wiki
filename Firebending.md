@@ -78,8 +78,9 @@ damage=0.75
 </details>
 
 ### HeatControl
+This fundamental ability allows the firebender to control and manipulate heat. It is extremely useful for ensuring that you are protected from any type of fire. It also offers great utility as it is capable of illuminating dark areas, melting snow and even cooking food!
 
-> This fundamental ability allows the firebender to control and manipulate heat. It is extremely useful for ensuring that you are protected from any type of fire. It also offers great utility as it is capable of illuminating dark areas, melting snow and even cooking food!
+> Left click while looking at ice to melt it or fire to extinguish it. Hold sneak while you have raw food your on hand to cook it. While on the HeatControl slot you are immune to fire tick damage. Right click to toggle the light source.
 
 <details><summary>Default Config</summary>
 
