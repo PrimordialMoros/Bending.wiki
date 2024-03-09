@@ -10,9 +10,9 @@ If you are new to bending then check the [[Getting Started]] page.
 - Dynamic ability interactions
 - Accurate collision system
 - Compelling combat system
-- Fully [translatable](../Localization)
+- Fully [translatable](../wiki/Localization)
 - Support for bending mobs
-- Robust, flexible [API](../Developer-API)
+- Robust, flexible [API](Developer-API)
 
 ### Supported Platforms
 - [Fabric](Fabric) (serverside mod, also works in singleplayer)
