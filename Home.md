@@ -10,7 +10,7 @@ If you are new to bending then check the [[Getting Started]] page.
 - Dynamic ability interactions
 - Accurate collision system
 - Compelling combat system
-- Fully [translatable](../wiki/Localization)
+- Fully [translatable](Localization)
 - Support for bending mobs
 - Robust, flexible [API](Developer-API)
 
