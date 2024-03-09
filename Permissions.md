@@ -1,5 +1,5 @@
 ### Command permissions
-Check [[Commands]]
+Check [[Commands]].
 
 ### Ability permissions
 Each ability requires the `bending.ability.<name>` permission node in order to be bound and used (e.g `bending.ability.catapult`).
