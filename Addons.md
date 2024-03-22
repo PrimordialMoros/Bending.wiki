@@ -1,6 +1,6 @@
 Bending has a platform agnostic addon loading system.
 
-An addon example can be found [here](https://github.com/PrimordialMoros/bending-test-plugin).
+An addon example can be found [here](https://github.com/PrimordialMoros/bending-example-addon).
 
 ## Usage
 
