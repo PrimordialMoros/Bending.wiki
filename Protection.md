@@ -1,17 +1,3 @@
-In `bending.conf` you can toggle which protection plugins you want bending to respect.
-
-<details><summary>Default Config</summary>
-
-```hocon
-protection {
-    GriefPrevention=true
-    LWC=true
-    Towny=true
-    WorldGuard=true
-}
-```
-</details>
-
 ### Towny
 
 Players can only use bending inside towns if they are allowed to build in them.
