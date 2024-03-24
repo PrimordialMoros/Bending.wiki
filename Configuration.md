@@ -78,13 +78,13 @@ storage {
     database=bending
     # Available options:
     # - Remote:
-    # > POSTGRESQL (preferred)
-    # > MARIADB
-    # > MYSQL
+    #   > POSTGRESQL (preferred)
+    #   > MARIADB
+    #   > MYSQL
     # - Local:
-    # > H2 (preferred)
-    # > HSQL
-    # > JSON
+    #   > H2 (preferred)
+    #   > HSQL
+    #   > JSON
     engine=H2
     host=localhost
     password=password
