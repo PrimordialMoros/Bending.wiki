@@ -1,20 +1,27 @@
 #### Index:
 
-1. [I have a problem with Bending and x doesn't work, where can I get help?](##i-have-a-problem-with-bending-and-x-doesnt-work-where-can-i-get-help)
-1. [What are addons and where can I find them?](##what-are-addons-and-where-can-i-find-them)
+1. [Why is Bending not working?](#why-is-bending-not-working)
+1. [How can I lock abilities behind a progression system?](#how-can-i-lock-abilities-behind-a-progression-system)
+1. [Why is my Firebending blue?](#why-is-my-firebending-blue)
+1. [What are addons and where can I find them?](#what-are-addons-and-where-can-i-find-them)
 
 ---
 
-## I have a problem with Bending and x doesn't work, where can I get help?
+## Why is Bending not working?
 
-1. Make sure that you are running the **latest version**!
-1. Collect any relevant error logs and stacktraces.
-1. Open an [issue](https://github.com/PrimordialMoros/Bending/issues) and describe your problem in detail with steps to reproduce.
+1. Make sure you are running the **latest Bending version** and your platform is up to date.
+1. Check your logs for any errors then [ask for help or submit a bug report](https://github.com/PrimordialMoros/Bending/issues).
 
----
+## How can I lock abilities behind a progression system?
+
+For maximum flexibility, every ability is linked to a permission node (`bending.ability.<name>`). All you have to do is negate that node and then grant it based on some condition/achievement of your choosing.
+
+## Why is my Firebending blue?
+
+That's because you have the `bending.bluefire` permission node (operator by default).
 
 ## What are addons and where can I find them?
 
-Addons as an easy way to integrate with the API in a platform agnostic way.
+Addons are an easy way to integrate with the API in a platform agnostic way.
 There's no public repository for them since Bending provides all the features and mechanics you might need!
 If you are looking for something specific, feel free to make a suggestion instead.
