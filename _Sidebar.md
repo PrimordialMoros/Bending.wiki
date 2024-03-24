@@ -13,8 +13,8 @@
 # Advanced
 - [Permissions](Permissions)
 - [Configuration](Configuration)
-- [Storage](Storage)
 - [Protections](Protection)
+- [Storage](Storage)
 - [Localization](Localization)
 - [Placeholders](Placeholders)
 - [Modifiers](Modifiers)
