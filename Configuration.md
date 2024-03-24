@@ -58,7 +58,7 @@ properties {
 
 ### Protection
 
-In this section you can configure which protection plugins bending should respect.
+In this section you can configure which [protection](Protection) plugins bending should respect.
 
 ```hocon
 protection {
@@ -71,7 +71,7 @@ protection {
 
 ### Storage
 
-This section holds the connection info for the storage backend.
+This section holds the connection info for the [storage](Storage) backend.
 
 ```hocon
 storage {
