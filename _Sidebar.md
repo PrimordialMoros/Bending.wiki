@@ -1,3 +1,4 @@
+# Basics
 - [Home](Home)
 - [Getting Started](Getting-Started)
 - Abilities
@@ -5,18 +6,24 @@
   - [Waterbending](Waterbending)
   - [Earthbending](Earthbending)
   - [Firebending](Firebending)
-- [Permissions](Permissions)
 - [Commands](Commands)
 - [Presets](Presets)
-- [Modifiers](Modifiers)
+- [Frequently Asked Questions](FAQ)
+
+# Advanced
+- [Configuration](Configuration)
+- [Permissions](Permissions)
 - [Localization](Localization)
 - [Placeholders](Placeholders)
 - [Storage](Storage)
-- Platforms
-  - [Fabric](Fabric)
-  - [Paper](Paper)
-  - [Sponge](Sponge)
 - [Protections](Protection)
-- Developers
-  - [Developer API](Developer-API)
-  - [Addons](Addons)
+- [Modifiers](Modifiers)
+
+# Platforms
+- [Fabric](Fabric)
+- [Paper](Paper)
+- [Sponge](Sponge)
+
+# Developers
+- [Developer API](Developer-API)
+- [Addons](Addons)
