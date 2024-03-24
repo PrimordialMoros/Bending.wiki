@@ -1,3 +1,11 @@
+### GriefPrevention
+
+Players can only use bending inside land claim they can build in.
+
+### LWC
+
+Players won't be able to affect blocks protected blocks.
+
 ### Towny
 
 Players can only use bending inside towns if they are allowed to build in them.
