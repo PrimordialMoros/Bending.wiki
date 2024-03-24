@@ -11,12 +11,12 @@
 - [Frequently Asked Questions](FAQ)
 
 # Advanced
-- [Configuration](Configuration)
 - [Permissions](Permissions)
-- [Localization](Localization)
-- [Placeholders](Placeholders)
+- [Configuration](Configuration)
 - [Storage](Storage)
 - [Protections](Protection)
+- [Localization](Localization)
+- [Placeholders](Placeholders)
 - [Modifiers](Modifiers)
 
 # Platforms
