@@ -4,7 +4,7 @@ Players can only use bending inside land claim they can build in.
 
 ### LWC
 
-Players won't be able to affect blocks protected blocks.
+Players won't be able to affect protected blocks.
 
 ### Towny
 
