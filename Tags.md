@@ -41,7 +41,7 @@ Bending supports custom blocks and items through the following tags (namespace: 
 
 ### Example Usage
 
-Let's say you wanted to add `end_stone` as an earth bendable source through a [data pack]((https://minecraft.wiki/w/Tutorials/Creating_a_data_pack)):
+Let's say you wanted to add `end_stone` as an earth bendable source through a [data pack](https://minecraft.wiki/w/Tutorials/Creating_a_data_pack):
 
 `data/bending/tags/blocks/extra_earth_sources.json`
 ```json
