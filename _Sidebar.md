@@ -18,6 +18,7 @@
 - [Localization](Localization)
 - [Placeholders](Placeholders)
 - [Modifiers](Modifiers)
+- [Tags](Tags)
 
 # Platforms
 - [Fabric](Fabric)
