@@ -1,4 +1,12 @@
-Bending supports custom blocks and items through the following tags (namespace: `bending`):
+**This page mainly pertains to modded environments with custom blocks and items!** 
+
+Bending will automatically detect blocks and items but sometimes extra context might be needed regarding those.
+
+[Tags](https://minecraft.wiki/w/Tag) are a vanilla minecraft system to group game objects. Bending uses tags to categorize sources for EarthBending, WaterBending and other miscellaneous purposes.
+
+### Provided Tags
+
+All the following tags use the `bending` namespace.
 
 <details><summary>Block Tags:</summary>
 
