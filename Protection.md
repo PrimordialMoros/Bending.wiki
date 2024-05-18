@@ -1,6 +1,8 @@
+By default, Bending will detect and respect the following protection plugins:
+
 ### GriefPrevention
 
-Players can only use bending inside land claim they can build in.
+Players can only use bending inside land claims they can build in.
 
 ### LWC
 
