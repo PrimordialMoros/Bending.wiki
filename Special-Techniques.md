@@ -12,3 +12,6 @@ transient-cooldown=30000
 transient-duration=3000
 ```
 </details>
+
+#### Tips
+Each elemental chakra will be automatically opened if you have at least one ability of that element bound. Therefore, if you use a varied preset, you'll only need to open the remaining 3 chakras making it much easier to unlock the full Avatar State potential!
