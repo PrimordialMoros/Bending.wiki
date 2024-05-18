@@ -3,6 +3,7 @@
 1. [Why is Bending not working?](#why-is-bending-not-working)
 1. [How can I lock abilities behind a progression system?](#how-can-i-lock-abilities-behind-a-progression-system)
 1. [Why is my Firebending blue?](#why-is-my-firebending-blue)
+1. [Why can I not activate my bound abilities?](#why-can-i-not-activate-my-bound-abilities)
 1. [What are addons and where can I find them?](#what-are-addons-and-where-can-i-find-them)
 
 ---
@@ -19,6 +20,10 @@ For maximum flexibility, every ability is linked to a permission node (`bending.
 ## Why is my Firebending blue?
 
 That's because you have the `bending.bluefire` permission node (operator by default).
+
+## Why can I not activate my bound abilities?
+
+If you have the proper permissions and can successfully bind your abilities but not activate them, check whether you have any [[protection]] registered.
 
 ## What are addons and where can I find them?
 
