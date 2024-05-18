@@ -6,6 +6,7 @@
   - [Waterbending](Waterbending)
   - [Earthbending](Earthbending)
   - [Firebending](Firebending)
+  - [Special Techniques](Special-Techniques)
 - [Commands](Commands)
 - [Presets](Presets)
 - [Frequently Asked Questions](FAQ)
