@@ -16,7 +16,7 @@ The API artifact is published to the Maven Central repository:
  <dependency>
     <groupId>me.moros</groupId>
     <artifactId>bending-api</artifactId>
-    <version>3.8.0</version>
+    <version>3.9.0</version>
     <scope>provided</scope>
 </dependency>
  ```
@@ -29,7 +29,7 @@ repositories {
 }
 
 dependencies {
-    implementation("me.moros:bending-api:3.8.0")
+    implementation("me.moros:bending-api:3.9.0")
 }
 ```
 
