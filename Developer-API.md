@@ -29,7 +29,7 @@ repositories {
 }
 
 dependencies {
-    implementation("me.moros:bending-api:3.10.0")
+    compileOnly("me.moros:bending-api:3.10.0")
 }
 ```
 
