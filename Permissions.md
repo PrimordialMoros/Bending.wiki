@@ -12,9 +12,16 @@ Each ability requires the `bending.ability.<name>` permission node in order to b
 | `bending.metal`                 | True          | Allows the use of metalbending abilities and features                              |
 | `bending.bluefire`              | Operator      | Makes the user's firebending abilities utilize blue fire (like Azula)<sup>1</sup>  |
 | `bending.board`                 | True          | Allows players to view the bending board                                           |
-| `bending.admin.overridelock`    | False         | Allows overriding and breaking containers locked by the Locksmithing metal passive |
 
 <sup>1. This is only visual, there's no other effect to gameplay. If you wish to make the user skills more powerful you can use [[Modifiers]].</sup>
+
+#### Deprecated permissions
+
+These permissions are no longer used.
+
+| Permission                      | Default Value | Last version | Description                                                                        |
+|---------------------------------|---------------|--------------|------------------------------------------------------------------------------------|
+| `bending.admin.overridelock`    | False         | 3.10.1       | Allows overriding and breaking containers locked by the Locksmithing metal passive |
 
 -----
 
