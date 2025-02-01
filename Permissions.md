@@ -26,14 +26,16 @@ These permissions are no longer used.
 -----
 
 ### LuckPerms
-Bending adds 2 custom [Contexts](https://luckperms.net/wiki/Context) to the popular permission plugin.
+Bending adds the following custom [Contexts](https://luckperms.net/wiki/Context) to the popular permission plugin.
 
-| Context Key     | Description                                     | Example               |
-|:----------------|-------------------------------------------------|-----------------------|
-| bending:element | Returns if the player has the specified element | bending:element=earth |
-| bending:avatar  | Returns if the player has all 4 elements        | bending:avatar=true   | 
+| Context Key           | Description                                                | Example                 |
+|:----------------------|------------------------------------------------------------|-------------------------|
+| bending:element       | Returns if the player has the specified element            | bending:element=earth   |
+| bending:avatar        | Returns if the player has all 4 elements                   | bending:avatar=true     | 
+| bending:element-count | Returns if the player has the specified amount of elements | bending:element-count=2 | 
 
-You can use these to automatically apply prefixes to players based on their elements!
+Some common usecases for these contexts include applying prefixes to players based on their elements or only allowing people to choose their element once.
 
-Example:
-`/lp group default meta addprefix 100 "[Air] " bending:element=air`
+Examples:
+- `/lp group default meta addprefix 100 "[Air] " bending:element=air`
+- `/lp group default permission set bending.command.choose true bending:element-count=0`
