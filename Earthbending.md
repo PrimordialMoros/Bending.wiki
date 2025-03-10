@@ -42,9 +42,9 @@ This passive ability allows metalbenders to control various metal objects such a
 > Right click an iron door or trapdoor to open/close it. Hold sneak while looking at a minecart to control it.
 
 ### Locksmithing
-This passive ability allows metalbenders to forge keys out of various metals and lock containers.
+This passive ability allows metalbenders to forge keys out of various metals and unlock containers.
 
-> Right click a container using an ingot to create a key and lock it. Hold sneak while right clicking with a valid key to remove the lock.
+> Right click a locked container using any metal ingot to open it.
 
 -----
 
