@@ -24,15 +24,15 @@ Command argument syntax: `<required argument> [optional argument]`
 
 ## Admin commands
 
-| Command                              | Permission                     | Description                                            |
-|--------------------------------------|--------------------------------|--------------------------------------------------------|
-| `/bending reload`                    | `bending.command.reload`       | Reload the plugin and its translations                 |
-| `/bending choose <element> [target]` | `bending.command.choose.other` | Choose the specified element for the specified user    |
-| `/bending add <element>`             | `bending.command.add`          | Add an element                                         |
-| `/bending add <element> [target]`    | `bending.command.add.other`    | Add an element to the specified user                   |
-| `/bending remove <element>`          | `bending.command.remove`       | Remove an element                                      |
-| `/bending remove <element> [target]` | `bending.command.remove.other` | Remove an element from the specified user              |
-| `/bending modifier`                  | `bending.command.modify`       | [[Modifiers]]                                          |
-| `/bending attribute <ability>`       | `bending.command.attribute`    | View all attribute values for a specific ability       |
-| `/bending export [file]`             | `bending.command.export`       | [Exporting](Storage#exporting)                         |
-| `/bending import <file>`             | `bending.command.import`       | [Importing](Storage#importing)                         |
+| Command                                 | Permission                     | Description                                            |
+|-----------------------------------------|--------------------------------|--------------------------------------------------------|
+| `/bending reload`                       | `bending.command.reload`       | Reload the plugin and its translations                 |
+| `/bending choose <element> [target]`    | `bending.command.choose.other` | Choose the specified element for the specified user    |
+| `/bending add <element>`                | `bending.command.add`          | Add an element                                         |
+| `/bending add <element> [target]`       | `bending.command.add.other`    | Add an element to the specified user                   |
+| `/bending remove <element>`             | `bending.command.remove`       | Remove an element                                      |
+| `/bending remove <element> [target]`    | `bending.command.remove.other` | Remove an element from the specified user              |
+| `/bending modifier`                     | `bending.command.modify`       | [[Modifiers]]                                          |
+| `/bending attribute <ability> [target]` | `bending.command.attribute`    | View all attribute values for a specific ability       |
+| `/bending export [file]`                | `bending.command.export`       | [Exporting](Storage#exporting)                         |
+| `/bending import <file>`                | `bending.command.import`       | [Importing](Storage#importing)                         |
