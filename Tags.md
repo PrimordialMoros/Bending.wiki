@@ -51,7 +51,7 @@ All the following tags use the `bending` namespace.
 
 Let's say you wanted to add `end_stone` as an earth bendable source through a [data pack](https://minecraft.wiki/w/Tutorials/Creating_a_data_pack):
 
-`data/bending/tags/blocks/extra_earth_sources.json`
+`data/bending/tags/block/extra_earth_sources.json`
 ```json
 {
   "replace": false,
