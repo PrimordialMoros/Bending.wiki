@@ -8,8 +8,8 @@ The API artifact is published to the Maven Central repository:
 ```xml
   <repositories>
     <repository>
-        <id>sonatype-oss-snapshots</id>
-        <url>https://oss.sonatype.org/content/repositories/snapshots/</url>
+        <id>central-portal-snapshots</id>
+        <url>https://central.sonatype.com/repository/maven-snapshots/</url>
     </repository>
   </repositories>
 
@@ -25,7 +25,7 @@ The API artifact is published to the Maven Central repository:
 ```kotlin
 repositories {
     mavenCentral()
-    maven("https://oss.sonatype.org/content/repositories/snapshots/") // For snapshots
+    maven("https://central.sonatype.com/repository/maven-snapshots/") // For snapshots
 }
 
 dependencies {
