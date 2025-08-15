@@ -4,7 +4,7 @@ By default, Bending will detect and respect the following protection plugins:
 
 Players can only use bending inside land claims they can build in.
 
-### LWC
+### Bolt
 
 Players won't be able to affect protected blocks.
 
