@@ -1,6 +1,8 @@
 ## Version Compatibility
 | Bending                | Paper          |
 |:-----------------------|----------------|
+| 3.13.1                 | 1.21.8         |
+| 3.13.0                 | 1.21.7         |
 | 3.12.0                 | 1.21.5         |
 | 3.11.0                 | 1.21.4         |
 | 3.10.0                 | 1.21.1         |
@@ -17,4 +19,4 @@
 - WorldGuard
 - GriefPrevention
 - Towny
-- LWC
+- Bolt
