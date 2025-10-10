@@ -17,6 +17,7 @@ _Waterbending is practiced by some people of the Water Tribe. Similar to their e
 1. [IceSpike](#icespike)
 1. [IceWall](#icewall)
 1. [HealingWaters](#healingwaters)
+1. [BloodBending](#bloodbending)
 1. [IceBerg](#iceberg) (Sequence)
 1. [WaterGimbal](#watergimbal) (Sequence)
 
@@ -250,6 +251,31 @@ cooldown=3000
 duration=3000
 range=5
 power=2
+```
+</details>
+
+### BloodBending
+Bloodbending is a special waterbending technique, so powerful that it was made illegal. In the absence of other water sources, a skilled bender may manipulate the blood of their enemies.
+
+> Hold sneak to start controlling your target. Release sneak to stop and recover your stamina. You can attack while actively bloodbending to attempt and disarm your enemy. Right click to toggle between single and multi target mode.
+
+<details><summary>Default Config</summary>
+
+```hocon
+cooldown=20000
+max-targets=5
+radius=5.0
+select-range=8.0
+stamina {
+    # Total stamina capacity
+    capacity=200
+    # Base stamina drain per second
+    drain-per-target=15
+    # Initial stamina cost when starting to bloodbend a target
+    initial-cost=20
+    # Stamina regeneration per second
+    regen=25
+}
 ```
 </details>
 
